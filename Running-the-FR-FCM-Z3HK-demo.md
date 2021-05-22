@@ -10,8 +10,8 @@ Note: The input data for this demo is about 2.86GB (~11 million cells across 39 
 1. Install the required PhenoSOM packages as described at [Installing PhenoSOM](https://github.com/esimonds/PhenoSOM/wiki/Installing-PhenoSOM)
 2. Download and unzip **PhenoSOM demo FR-FCM-Z3HK.zip** from [here](https://github.com/esimonds/PhenoSOM/raw/main/FR-FCM-Z3HK_demo/PhenoSOM_demo_FR-FCM-Z3HK.zip)
 3. There are two options to obtain the FCS files for this demo:
-Option 1:  Download the ZIP file [from FigShare here](https://figshare.com/articles/dataset/FCS_files_for_FR-FCM-Z3HK_PhenoSOM_demo/14643528)
-Option 2:  Log in to [FlowRepository accession ID FR-FCM-Z3HK](http://flowrepository.org/experiments/3636) and download the FCS files from the experiment with "Tcellpanel" in the filename. 
+*Option 1:  Download the ZIP file [from FigShare here](https://figshare.com/articles/dataset/FCS_files_for_FR-FCM-Z3HK_PhenoSOM_demo/14643528)
+*Option 2:  Log in to [FlowRepository accession ID FR-FCM-Z3HK](http://flowrepository.org/experiments/3636) and download the FCS files from the experiment with "Tcellpanel" in the filename. 
 4. After downloading, decompress the ZIP file. There should be 39 FCS files totaling about 2.86GB. Move the FCS files to the **FCSfiles** subfolder of the PhenoSOM demo folder.
 5. Run the **PhenoSOM demo FR-FCM-Z3HK master script.R** script and follow the prompts
 6. After running Step 1, check if your output matches the figure in the demo. Open the PNG file located at **Your_analysis_folder/Maps and plots of SOM nodes/FR-FCM-Z3HK Panel 1 PhenoSOM Step 1 tSNE map of SOM nodes by Rphenograph metacluster k_30 and size scaled to cell number.png** 
