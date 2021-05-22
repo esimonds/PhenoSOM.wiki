@@ -7,7 +7,7 @@ Note: The input data for this demo is about 2.86GB (~11 million cells across 39 
 
 ## Steps to run the demo:
 
-1. Install the required PhenoSOM packages as described on the [main readme](../README.md)
+1. Install the required PhenoSOM packages as described on the [main readme](https://github.com/esimonds/PhenoSOM#readme)
 2. Download and unzip **PhenoSOM demo FR-FCM-Z3HK.zip** from [here](https://github.com/esimonds/PhenoSOM/raw/main/FR-FCM-Z3HK_demo/PhenoSOM_demo_FR-FCM-Z3HK.zip)
 3. Visit [FlowRepository accession ID FR-FCM-Z3HK](http://flowrepository.org/experiments/3636) and download the FCS files from the experiment with "Tcellpanel" in the filename. There should be 39 FCS files totaling about 2.86GB. Move these to the **FCSfiles** subfolder.
 4. Run the **PhenoSOM demo FR-FCM-Z3HK master script.R** script and follow the prompts
