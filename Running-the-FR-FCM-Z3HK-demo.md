@@ -8,7 +8,7 @@ By following this demo, you will recreate the plots in Figure 1A (center panel) 
 ## Steps to run the demo:
 
 1. Install the required PhenoSOM packages as described at [Installing PhenoSOM](https://github.com/esimonds/PhenoSOM/wiki/Installing-PhenoSOM)
-2. Download and unzip **PhenoSOM demo FR-FCM-Z3HK.zip** from [here](https://github.com/esimonds/PhenoSOM/raw/main/FR-FCM-Z3HK_demo/PhenoSOM_demo_FR-FCM-Z3HK.zip)
+2. Download and unzip **PhenoSOM_demo_FR-FCM-Z3HK.zip** from [here](https://github.com/esimonds/PhenoSOM/raw/main/FR-FCM-Z3HK_demo/PhenoSOM_demo_FR-FCM-Z3HK.zip)
 3. There are two options to obtain the FCS files for this demo:
 * Option 1:  Download the ZIP file [from FigShare](https://figshare.com/articles/dataset/FCS_files_for_FR-FCM-Z3HK_PhenoSOM_demo/14643528) (this is the simpler option)
 * Option 2:  Log in to [FlowRepository accession ID FR-FCM-Z3HK](http://flowrepository.org/experiments/3636) and download all FCS files with "Tcellpanel" in the filename. 
