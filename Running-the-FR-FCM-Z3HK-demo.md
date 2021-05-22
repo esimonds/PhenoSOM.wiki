@@ -35,3 +35,26 @@ A:  About 2.5 hours for Step 1, 25 minutes for Step 2, and 1 minute for Step 3 (
 
 ## Q:  If the clustering results are stochastic, why does my output look identical to the demo?
 A:  The script uses the command "set.seed(42)" to force a random seed of 42. This was the same seed used when running the data in the Simonds et al. (2021) paper and in the demo.
+
+## Q: It's not working, what's wrong? 
+A:  The easiest thing to check is your package versions. It's possible that future package versions will break the demo. Since this project is not actively maintained, it may be necessary to roll back to older package versions. The demo master script has been tested on a Mac with Rstudio version 1.3.959, R version 4.0.3 and the following package versions:
+```R
+> packageVersion("Rtsne")
+[1] ‘0.15’
+> packageVersion("ggplot2")
+[1] ‘3.3.3’
+> packageVersion("RColorBrewer")
+[1] ‘1.1.2’
+> packageVersion("gplots")
+[1] ‘3.1.1’
+> packageVersion("tidyr")
+[1] ‘1.1.3’
+> packageVersion("data.table")
+[1] ‘1.14.0’
+> packageVersion("flowCore")
+[1] ‘2.0.1’
+> packageVersion("FlowSOM")
+[1] ‘1.20.0’
+> packageVersion("cytofkit2")
+[1] ‘2.0.1’
+```
