@@ -6,4 +6,4 @@
 
 3. [Configuring PhenoSOM to analyze your own datasets](https://github.com/esimonds/PhenoSOM/wiki/Configuring-PhenoSOM)
 
-4. [How does PhenoSOM work?](wiki/How PhenoSOM works)
+4. [How PhenoSOM works](https://github.com/esimonds/PhenoSOM/wiki/How-PhenoSOM-works)
