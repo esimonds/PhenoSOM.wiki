@@ -3,7 +3,7 @@ By following this demo, you will recreate the plots in Figure 1A (center panel) 
 
 <img src="https://github.com/esimonds/PhenoSOM/raw/main/FR-FCM-Z3HK_demo/images/Simonds_et_al_JITC_2021_Figure_1.png" alt="Simonds et al JITC 2021 Figure 1" width="250"/>
 
-Note: The input data for this demo is 2.86GB. It takes about 3 hours (mostly unattended) to run this demo all the way through, from raw data to volcano plots.
+Note: The input data for this demo is about 2.86GB (~11 million cells across 39 FCS files). It takes about 3 hours (mostly unattended) to run this demo all the way through, from raw data to volcano plots.
 
 ## Steps to run the demo:
 
