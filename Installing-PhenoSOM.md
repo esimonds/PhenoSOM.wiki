@@ -1,4 +1,4 @@
-### PhenoSOM is an R script and does not require installation of anything except Rstudio and some existing R packages
+Note: PhenoSOM is an R script and does not require installation of anything besides some existing R packages
 
 ### How to install the required packages:
 
