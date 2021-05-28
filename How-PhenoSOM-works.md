@@ -1,6 +1,6 @@
 ### Details on how PhenoSOM works were published in the supplemental methods of [Simonds et al *JITC* (2021)](http://doi.org/10.1136/jitc-2020-002181) and are reproduced below:
 
-## PhenoSOM links together published R packages to perform clustering and differential abundance comparisons. It was used in Simonds et al 2021 as described here:
+**PhenoSOM links together published R packages to perform clustering and differential abundance comparisons. It was used in Simonds et al 2021 as described here:**
 
 1. For each FCS file (e.g. patient sample), high-resolution clusters were identified by clustering all cells into 900 SOM nodes (30 x 30 grid) using the FlowSOM package for R (van Gassen et al Cytometry A 2015). This reduced the input to the PhenoGraph algorithm from millions of cells to hundreds of clusters, dramatically speeding it up. Channels used for clustering are indicated in Suppl Tables S3, S4 and S5.
 
